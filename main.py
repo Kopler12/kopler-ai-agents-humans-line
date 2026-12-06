@@ -9,6 +9,8 @@ charge by the hour. The program writes exactly that one line, no more, to
 
 import os
 
+# My wager here is on stamina over brains: a worker that never clocks out
+# can out-bill a smarter one that still needs sleep.
 LINE = (
     "By 2027 the agents out-earn us \u2014 not because they are smarter, "
     "but because they never sleep, never strike, and bill by the "
